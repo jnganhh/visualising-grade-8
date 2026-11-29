@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { ArrowLeft, Menu, X } from 'lucide-react';
 import { CurriculumGuide, LabTab, MasteryStats } from './components/CurriculumGuide';
 import { EquationsLab } from './components/EquationsLab';
 import { LinearGraphLab } from './components/LinearGraphLab';
@@ -109,8 +109,15 @@ export default function App() {
             })}
           </nav>
 
-          {/* Zone 3: Single Primary Action */}
-          <div className="flex items-center gap-3 shrink-0">
+          {/* Zone 3: Back to Hub + Primary Action */}
+          <div className="flex items-center gap-2.5 shrink-0">
+            <a
+              href="https://jnganhh.github.io/marcus-hub/"
+              className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold rounded-lg border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 hover:text-slate-950 transition-colors whitespace-nowrap shrink-0"
+            >
+              <ArrowLeft className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <span>Back to Hub</span>
+            </a>
             <button
               type="button"
               onClick={() => handleSelectTab('practice')}

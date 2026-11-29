@@ -1,0 +1,6 @@
+{
+  "name": "MapleMath 8",
+  "description": "Interactive Ontario Grade 8 mathematics lab for proportional relationships, rational number operations with fraction strips and number lines, and visual step-by-step equation solving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
